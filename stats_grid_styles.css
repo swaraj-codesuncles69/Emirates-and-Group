@@ -1,0 +1,41 @@
+/* Stats Grid in Org Section */
+.org-stats-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.org-stat-card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+    transition: transform 0.2s ease;
+}
+
+.org-stat-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.06);
+}
+
+.os-icon {
+    font-size: 20px;
+    color: #c92a2a;
+    /* Reddish tone similar to screenshot */
+    margin-bottom: 8px;
+}
+
+.os-label {
+    font-size: 11px;
+    color: #6b7280;
+    margin-bottom: 4px;
+}
+
+.os-value {
+    font-size: 14px;
+    font-weight: 600;
+    color: #1f2933;
+    line-height: 1.3;
+}
